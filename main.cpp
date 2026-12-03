@@ -36,16 +36,35 @@ void count_spaces() {
     (void)spaces;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int cobalt_canyon();
-extern "C" void placid_kite();
-extern "C" void cobalt_quartz();
+extern "C" void subtle_kite();
+extern "C" void swift_harbor();
+extern "C" void cedar_summit();
 
 int main() {
     fibonacci_step();
     min_of_two();
     count_bits();
     count_spaces();
-    placid_kite();
-    cobalt_quartz();
+    shift_right();
+    is_palindrome();
+    subtle_kite();
+    swift_harbor();
+    cedar_summit();
     return cobalt_canyon();
 }
